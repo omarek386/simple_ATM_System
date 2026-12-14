@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=Simple%20ATM%20System&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Interactive%20Python%20CLI%20ATM%20Simulator&descAlignY=58&descSize=17&animation=fadeIn" alt="Simple ATM System Header" width="100%" />
+  <img src="assets/banner.svg" alt="Simple ATM System Header" width="100%" />
 </p>
 
 <p align="center">
@@ -169,5 +169,5 @@ Full details and line references: [`docs/code-review.md`](docs/code-review.md).
 - **Email:** [omar@omarkhalifa.me](mailto:omar@omarkhalifa.me)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer&text=Omar%20Khalifa%20%E2%80%A2%20simple_ATM_System&fontSize=15&fontColor=FFFFFF&fontAlignY=68" alt="Simple ATM System Footer" width="100%" />
+  <img src="assets/footer.svg" alt="Simple ATM System Footer" width="100%" />
 </p>
