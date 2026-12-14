@@ -65,10 +65,14 @@ Implemented in [`ATM_System.py`](ATM_System.py) using only the Python standard l
 
 ```text
 simple_ATM_System/
-├── ATM_System.py       # Single-file CLI app: cardHolder class, ATM operations, and __main__ entrypoint
-├── README.md           # Branded project documentation
-└── docs/
-    └── code-review.md  # Detailed, line-referenced static code review (documentation only)
+├── ATM_System.py           # Single-file CLI app: cardHolder class, ATM operations, and __main__ entrypoint
+├── README.md               # Branded project documentation
+├── docs/
+│   ├── code-review.md      # Initial line-referenced static code review (documentation only)
+│   └── deep-review.md      # Deep code review: ATM logic, edge cases, error handling, and prioritized suggestions
+└── tests/
+    ├── __init__.py         # Test package marker
+    └── test_atm_system.py  # Unit & expected-failure bug-characterization tests (synthetic fixtures)
 ```
 
 ---
@@ -140,7 +144,7 @@ python3 ATM_System.py
 - **`[Data Integrity]`** Switch monetary calculations from `float` to `decimal.Decimal` with 2-decimal formatting.
 - **`[Maintainability]`** Replace bare `except:` blocks with specific exceptions (`ValueError`), remove unused `self` / `typing.Self` from `print_menu()`, and eliminate identifier shadowing.
 
-Full details and line references: [`docs/code-review.md`](docs/code-review.md).
+Full details and line references: [`docs/code-review.md`](docs/code-review.md) · [`docs/deep-review.md`](docs/deep-review.md) · Automated tests: [`tests/test_atm_system.py`](tests/test_atm_system.py) (`python3 -m unittest discover -s tests -v`).
 
 ---
 
